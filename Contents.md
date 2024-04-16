@@ -1,4 +1,3 @@
-# Contents
 1. Languages and Topics:
     - Explore various programming languages, advanced topics, and best practices.
     - Dive into Python, Java, C++, data structures, algorithms, and more.
