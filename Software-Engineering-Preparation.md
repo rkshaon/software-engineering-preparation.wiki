@@ -1,4 +1,3 @@
-# Software Engineering Preparation
 Welcome to the Software Engineering Preparation repository! 🚀
 
 ## Overview
